@@ -7,8 +7,8 @@ Friday, Dec 18, 2026 and the single concrete reason behind it.
 import os
 
 ENTRY = (
-    "BTC $43,250 next Friday, Dec 18: a 106 dollar index and spot-ETF "
-    "outflows keep every bounce sold into thin pre-holiday liquidity."
+    "BTC $43,250 on Dec 18, 2026: DXY at 106 and rising Fed rate-hike "
+    "expectations suppress risk demand, extending BTC's selloff."
 )
 
 
